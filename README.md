@@ -249,7 +249,3 @@ Set `EXPORT_MODEL = True` in the notebook to generate a new `trained_car_price_r
 ## Conclusion
 
 The project demonstrates an end-to-end supervised regression workflow using Random Forest. The tuned model achieves a held-out MAE of **97,905**, RMSE of **302,248**, and R-squared of **0.8616** on the supplied dataset. The notebook includes results from a median-price baseline and reference forest, along with visual diagnostics and limitations.
-
-## Data Attribution
-
-The CarDekho CSV and optional legacy artifacts were supplied for this project. Their original source, licence and redistribution permission have not been independently verified. Add the appropriate dataset attribution and confirm permission before publishing them publicly.
